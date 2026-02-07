@@ -12,7 +12,7 @@ I'm a Product Engineer who bridges the gap between business problems and AI solu
 
 ### 🔗 Links
 - [🌐 Full Portfolio / Bio Site](https://haydenhhjeong.github.io/haydenhhjeong/)
-- [📧 Email](mailto:jameshhjung@gmail.com)
+- [📧 Email](mailto:haydenhhjeong@gmail.com)
 
 ---
 *Generated with the help of Samantha ✨*
