@@ -1,4 +1,4 @@
-# Hi there, I'm 정현후 (James Jung) 👋
+# Hi there, I'm 정현후 (Hayden Jeong) 👋
 
 ## 🚀 AI Product Engineer | Problem Solver | Architect
 
